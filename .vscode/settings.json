@@ -1,0 +1,12 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/JARVIS/venv/Scripts/python.exe",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/JARVIS"
+    ],
+    "python.autoComplete.extraPaths": [
+        "${workspaceFolder}/JARVIS"
+    ],
+    "terminal.integrated.env.windows": {
+        "PYTHONPATH": "${workspaceFolder}/JARVIS"
+    }
+}
